@@ -36,3 +36,16 @@
 .plot-diagram polyline { stroke: var(--accent); stroke-width: 2.5px; fill: none; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .plot-diagram polyline[data-tone=neutral] { stroke: var(--muted); stroke-dasharray: 6 5; }
 .plot-diagram polyline[data-tone=warn] { stroke: var(--warn); }
+
+.bracket-scroll { max-height: 430px; overflow: auto; }
+.bracket-table { white-space: normal; }
+.bracket-table th, .bracket-table td { vertical-align: middle; }
+.bracket-table tr.pinned { background: color-mix(in oklch, var(--accent-soft), var(--panel) 55%); }
+.bracket-table .vs { margin: 0 7px; color: var(--muted); }
+.bracket-table .new-team { font-weight: 600; color: var(--accent); }
+.bracket-table .bye-cell small { color: var(--muted); font-weight: 400; }
+.late-tag { color: var(--warn); font-weight: 600; margin-left: 4px; }
+.sheet-meta { font-size: 13px; margin-bottom: 12px; }
+.redraft-panel { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.block-list { list-style: none; padding: 0; margin: 8px 0 12px; display: grid; gap: 6px; }
+.good-note { color: var(--good); }
